@@ -1,0 +1,48 @@
+import '../models/link_item.dart';
+
+final mockFeedLinks = <LinkItem>[
+  LinkItem(
+    id: '1',
+    title: 'Elif – Kampanya Linki',
+    url: 'https://hikayedekalmasin.com/elif',
+    type: LinkType.website,
+    creatorName: 'Elif Kaya',
+    creatorId: 'creator-elif',
+    createdAt: DateTime.now().subtract(const Duration(hours: 3)),
+    subtitle: 'Sonbahar stokları burada',
+    clicks: 842,
+  ),
+  LinkItem(
+    id: '2',
+    title: 'YouTube Setup Turu',
+    url: 'https://youtube.com/watch?v=demo',
+    type: LinkType.social,
+    creatorName: 'Deniz Studio',
+    creatorId: 'creator-deniz',
+    createdAt: DateTime.now().subtract(const Duration(days: 1)),
+    subtitle: 'Stüdyo ekipman listesi',
+    clicks: 325,
+  ),
+  LinkItem(
+    id: '3',
+    title: 'GlowUp Skin Routine',
+    url: 'https://glowup.com/routine',
+    type: LinkType.website,
+    creatorName: 'Elif Kaya',
+    creatorId: 'creator-elif',
+    createdAt: DateTime.now().subtract(const Duration(days: 2)),
+    subtitle: 'Cilt bakım checklist',
+    clicks: 1204,
+  ),
+  LinkItem(
+    id: '4',
+    title: 'Podcast Bölüm #19',
+    url: 'https://spotify.com/podcast/episode19',
+    type: LinkType.app,
+    creatorName: 'Sinem Akış',
+    creatorId: 'creator-sinem',
+    createdAt: DateTime.now().subtract(const Duration(days: 4)),
+    subtitle: 'Yeni sezon konuğu ile yayında',
+    clicks: 602,
+  ),
+];
